@@ -56,14 +56,14 @@ With `npm run dev` running, open `http://localhost:1337` in a browser. The panel
 - narrow the window to 360 × 560, the size the panel asks the Designer for (the browser's device toolbar sets an exact size),
 - run `document.documentElement.dataset.theme = 'light'` in the console for the light theme, and `delete document.documentElement.dataset.theme` to go back.
 
-| Command             | What it does                                                     |
-| :------------------ | :--------------------------------------------------------------- |
-| `npm run build`     | Build `dist/index.html` and `dist/index.js` with esbuild.        |
-| `npm run dev`       | Rebuild on every change and serve the extension.                 |
-| `npm run bundle`    | Build and write `bundle.zip`, to upload as an extension version. |
-| `npm run typecheck` | Type-check with TypeScript.                                      |
-| `npm run lint`      | ESLint and Prettier.                                             |
-| `npm test`          | Unit tests for the helpers in `src/` (Node test runner).         |
+| Command | What it does |
+| :--- | :--- |
+| `npm run build` | Build `dist/index.html` and `dist/index.js` with esbuild. |
+| `npm run dev` | Rebuild on every change and serve the extension. |
+| `npm run bundle` | Build and write `bundle.zip`, to upload as an extension version. |
+| `npm run typecheck` | Type-check with TypeScript. |
+| `npm run lint` | ESLint and Prettier. |
+| `npm test` | Unit tests for the helpers in `src/` (Node test runner). |
 
 ## Publishing
 
