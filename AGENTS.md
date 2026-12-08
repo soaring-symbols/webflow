@@ -27,7 +27,7 @@ When the library releases a new minor line, update the extension in one change: 
 
 ### Assets on the site
 
-A mark's asset is named by `assetFileName`: slug, file, the year of an older mark, the mono color, and the release (`vietnam-airlines-logo-mono-0a2240-0.6.1.svg`). Inserting the same file of the same release again reuses the asset, found by name among the site's assets; a new release uploads a new one, so a redrawn mark never changes a page that already shows the old one.
+A mark's asset is named by `assetFileName`: slug, the other tail's slug for one of an airline's other tails, file, the year of an older mark, the mono color, and the release (`vietnam-airlines-logo-mono-0a2240-0.6.1.svg`). Inserting the same file of the same release again reuses the asset, found by name among the site's assets; a new release uploads a new one, so a redrawn mark never changes a page that already shows the old one.
 
 ## Commands
 
