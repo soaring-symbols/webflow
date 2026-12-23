@@ -61,6 +61,7 @@ Soaring Symbols brings a curated collection of airline logos, icons and tail des
 **Find an airline**
 
 - Search 180+ airlines by name, other names they go by (SWISS), IATA code (VN), ICAO code (HVN), callsign or slug.
+- Search a country, a hub (HAN), an alliance, "low-cost" or "flag carrier" to list its airlines.
 - Every airline shows its codes, country and alliance; cargo airlines and airlines that have ceased operations are marked.
 - The oneworld, SkyTeam and Star Alliance marks are there too.
 

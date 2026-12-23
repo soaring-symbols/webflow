@@ -7,7 +7,7 @@ A Webflow Designer extension to search airlines by name, IATA or ICAO code and i
 >
 > Submitting it takes many steps, a demo video for Webflow's review team among them, and that is where it stopped. If you'd like to help record one, [open an issue](https://github.com/soaring-symbols/webflow/issues) with a link to it on Loom or YouTube, as Webflow asks, and I'll give the Marketplace another try. Everything else the form asks for is ready in [`store/`](store/).
 
-- Search 180+ airlines by name, other names they go by (SWISS), IATA or ICAO code, callsign or slug, and alliances (oneworld, SkyTeam, Star Alliance) by name. Cargo airlines are marked "Cargo", and searching "cargo" lists them.
+- Search 180+ airlines by name, other names they go by (SWISS), IATA or ICAO code, callsign or slug, and alliances (oneworld, SkyTeam, Star Alliance) by name. Cargo airlines are marked "Cargo", and searching "cargo" lists them. Searching a country, a hub ("HAN"), an alliance, "low-cost" or "flag carrier" lists its airlines, and former names and codes work too.
 - Select an element on the page, then click a mark: it goes inside the element as an image, or right after it when the element can't hold one.
 - Marks are uploaded to the site's assets, into a "Soaring Symbols" folder, with alt text naming the airline (e.g. "Vietnam Airlines logo"). Inserting the same mark again reuses its asset.
 - Pick the size of inserted marks (16 to 256 px), set by a class (`soaring-symbols-64`) you can restyle for every mark of that size, and the color of monochrome marks, or use the airline's primary color. Both are remembered.
