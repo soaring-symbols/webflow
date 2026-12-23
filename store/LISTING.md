@@ -29,7 +29,7 @@ Soaring Symbols
 
 Fewer than 140 characters.
 
-Search 180+ airlines and alliances by name or IATA/ICAO code, and insert their logos, icons and tails into your page as SVG images.
+Search airlines and alliances by name or IATA/ICAO code, and insert their logos, icons and tails into your page as SVG images.
 
 ### App homepage URL
 
@@ -49,7 +49,7 @@ Soaring Symbols (30 characters at most, without "Webflow").
 
 100 characters at most.
 
-Search 180+ airlines and alliances, then insert their logos, icons and tails into your page as SVG.
+Search airlines and alliances, then insert their logos, icons and tails into your page as SVG.
 
 ### Long description
 
@@ -60,7 +60,7 @@ Soaring Symbols brings a curated collection of airline logos, icons and tail des
 
 **Find an airline**
 
-- Search 180+ airlines by name, other names they go by (SWISS), IATA code (VN), ICAO code (HVN), callsign or slug.
+- Search airlines by name, other names they go by (SWISS), IATA code (VN), ICAO code (HVN), callsign or slug.
 - Search a country, a hub (HAN), an alliance, "low-cost" or "flag carrier" to list its airlines.
 - Every airline shows its codes, country and alliance; cargo airlines and airlines that have ceased operations are marked.
 - The oneworld, SkyTeam and Star Alliance marks are there too.
@@ -84,7 +84,7 @@ Logos and icons are shown for reference. The trademarks belong to their airlines
 
 Five at most, one short line each: the form cuts longer ones (around 40 characters).
 
-1. Search 180+ airlines by name or code
+1. Search airlines by name or code
 2. One-click insert into the selection
 3. Saved to Assets with alt text
 4. Color, mono and dark versions
