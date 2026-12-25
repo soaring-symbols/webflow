@@ -11,7 +11,7 @@ What to fill in for the app in Webflow, in two places: the app's settings (**Wor
 Copied from `exports/webflow/` in [soaring-symbols/brand](https://github.com/soaring-symbols/brand), which renders them; change them there first.
 
 - App icon (app settings): `store/icon.png`, 256×256.
-- Logo (Marketplace): `store/logo.png`, 900×900, under 50 KB. Alt text: Soaring Symbols logo: the letters S S on two dark split-flap tiles, like a departure board, on a yellow square.
+- Logo (Marketplace): `store/logo.png`, 900×900, under 50 KB. Alt text: Soaring Symbols logo: a dark letter S on a yellow split flap, like one on a departure board.
 - Screenshots (Marketplace, 1280×846, four to five), in this order, with their alt text:
     1. `store/screenshot-demo.png`: The Soaring Symbols panel beside the demo site's dark hero, with Vietnam Airlines' icon for dark backgrounds just inserted into the selected element.
     2. `store/screenshot-insert.png`: The panel beside an airline partners page, with the Vietnam Airlines logo just inserted into the selected element.
