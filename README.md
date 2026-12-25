@@ -62,7 +62,7 @@ With `npm run dev` running, open `http://localhost:1337` in a browser. The panel
 | `npm run dev` | Rebuild on every change and serve the extension. |
 | `npm run bundle` | Build and write `bundle.zip`, to upload as an extension version. |
 | `npm run typecheck` | Type-check with TypeScript. |
-| `npm run lint` | ESLint and Prettier. |
+| `npm run lint` | ESLint and oxfmt. |
 | `npm test` | Unit tests for the helpers in `src/` (Node test runner). |
 
 ## Publishing

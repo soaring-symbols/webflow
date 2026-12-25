@@ -16,8 +16,8 @@
     "bundle": "node scripts/build.js && webflow extension bundle",
     "review": "node scripts/review.js",
     "typecheck": "tsc --noEmit",
-    "lint": "eslint . && prettier --check .",
-    "format": "prettier --write .",
+    "lint": "eslint . && oxfmt --check",
+    "format": "oxfmt",
     "test": "node --test \"test/**/*.test.ts\""
   },
   "dependencies": {
@@ -31,9 +31,8 @@
     "concurrently": "^10.0.7",
     "esbuild": "^0.28.2",
     "eslint": "^10.15.0",
-    "eslint-config-prettier": "^10.1.8",
     "globals": "^17.14.0",
-    "prettier": "^3.10.1",
+    "oxfmt": "^0.84.0",
     "typescript-eslint": "^8.74.0"
   }
 }

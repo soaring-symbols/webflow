@@ -38,8 +38,8 @@ A mark's asset is named by `assetFileName`: slug, the other tail's slug for one 
 | `npm run bundle` | Build, then `webflow extension bundle` writes `bundle.zip` (git-ignored) to upload. |
 | `npm run review` | Write `review.zip` (git-ignored), the source map artifact for a Marketplace submission, from the same build as `bundle.zip`. |
 | `npm run typecheck` | `tsc --noEmit`, with the Designer API types from `@webflow/designer-extension-typings`. |
-| `npm run lint` | ESLint, then Prettier in check mode. |
-| `npm run format` | Prettier. |
+| `npm run lint` | ESLint, then oxfmt in check mode. |
+| `npm run format` | oxfmt. |
 | `npm test` | `node --test` on `test/**/*.test.ts` (Node 22.18+). |
 
 Dependencies are tracked in both `package-lock.json` and `bun.lock`; update both together. The Webflow CLI (`@webflow/webflow-cli`) is a dev dependency, so the scripts need no global install.
@@ -54,5 +54,5 @@ Dependencies are tracked in both `package-lock.json` and `bun.lock`; update both
 
 ## Conventions
 
-- Prettier (4 spaces, single quotes, no semicolons, trailing commas, width 80) and ESLint with `typescript-eslint`, including a blank line before `return`, as in the library repo. Markdown is left to markdownlint: `*.md` is in `.prettierignore`, since Prettier pads tables to line up their columns and has no option to stop it, so tables stay compact (`| a | b |`).
+- oxfmt (`.oxfmtrc.json`: 4 spaces, single quotes, no semicolons, trailing commas except in `.jsonc`, width 80) and ESLint with `typescript-eslint`, including a blank line before `return`, as in the library repo. Markdown is left to markdownlint: `*.md` is in its `ignorePatterns`, since oxfmt pads tables to line up their columns and has no option to stop it, so tables stay compact (`| a | b |`).
 - Commits follow Conventional Commits, e.g. `feat: insert marks into the selected element`.
